@@ -2,7 +2,7 @@
 require_once 'db_connect.php';
 includeHeader('Add Patient');
 
-$first_name = $last_name = $birth_date = $gender = $phone = $address = '';
+$first_name = $last_name = $birth_date = $gender = $contact_number = $address = '';
 $errors = [];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {

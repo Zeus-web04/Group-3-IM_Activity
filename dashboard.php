@@ -559,7 +559,6 @@ session_start();
                 </div>
             </div>
         </div>
-        </div>
 
         <?php
         // Get statistics from database
